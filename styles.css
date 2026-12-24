@@ -337,9 +337,14 @@ h1 {
 }
 
 @media (min-width: 900px) {
-  .service-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; }
+  .service-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 56px;
+    align-items: center;
+  }
+  .service-copy h2 { max-width: 24ch; }
   .service-media {
-    margin-right: -28px;
+    margin-right: -40px;
     margin-block: clamp(-48px, -3.2vw, -24px);
   }
   .service-media img { height: clamp(400px, 37vw, 560px); }
@@ -662,5 +667,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 
 /* on wide screens the service photo bleeds past the tinted panel */
 @media (min-width: 1300px) {
-  .service-media { margin-right: -88px; margin-block: -56px; }
+  .service-panel { grid-template-columns: minmax(500px, 1fr) 1.05fr; }
+  .service-media { margin-right: -40px; margin-block: -56px; }
 }
