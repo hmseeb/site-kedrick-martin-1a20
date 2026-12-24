@@ -256,10 +256,12 @@ h1 {
 
 @media (min-width: 900px) {
   .hero {
-    grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+    grid-template-columns:
+      minmax(0, calc(520px + max(var(--gutter), (100vw - var(--maxw)) / 2 + var(--gutter)) + clamp(32px, 4vw, 56px)))
+      minmax(0, 1fr);
     align-items: stretch;
     padding-bottom: 0;
-    min-height: min(calc(100svh - var(--header-h)), 840px);
+    min-height: calc(100svh - 76px);
   }
   .hero-copy {
     order: 1;
@@ -267,10 +269,11 @@ h1 {
     padding: clamp(32px, 5vw, 64px) clamp(32px, 4vw, 56px) clamp(32px, 5vw, 64px)
              max(var(--gutter), calc((100vw - var(--maxw)) / 2 + var(--gutter)));
   }
+  .hero-copy h1, .hero-copy .hero-lede { max-width: 520px; }
   .hero-media {
     order: 2;
     margin: 0;
-    height: auto;
+    height: calc(100svh - 76px);
     border-radius: var(--radius-photo) 0 0 var(--radius-photo);
     box-shadow: none;
   }
