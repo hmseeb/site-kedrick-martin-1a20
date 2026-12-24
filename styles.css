@@ -441,11 +441,12 @@ h1 {
 .area-head h2 { font-size: clamp(1.95rem, 5.2vw, 3.1rem); max-width: 20ch; }
 .area-head p { margin-top: 18px; color: var(--ink-2); max-width: 40ch; font-size: 1.06rem; }
 
-.fact-rows { display: grid; gap: 16px; }
+.fact-rows { display: grid; gap: 12px; }
 .fact-rows li {
   background: #e8eff7;
   border: 0;
   border-radius: 16px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / .04);
   padding: 18px 22px;
   display: flex;
   flex-wrap: wrap;
@@ -462,11 +463,6 @@ h1 {
   color: var(--ink-2);
 }
 .fact-val { font-size: 1.12rem; font-weight: 700; color: var(--ink); }
-
-@media (min-width: 760px) {
-  .fact-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fact-rows li:last-child { grid-column: 1 / -1; }
-}
 
 @media (min-width: 900px) {
   .area-head h2 { max-width: 18ch; }
